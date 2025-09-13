@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "wheat-field-1",
+      "description": "Golden wheat field under a blue sky",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "teff-harvest-1",
+      "description": "Farmers harvesting teff in a sunny field",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "teff harvest"
+    },
+    {
+      "id": "coffee-beans-1",
+      "description": "Close up of fresh coffee beans on a plant",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "coffee beans"
+    },
+    {
+      "id": "avocado-orchard-1",
+      "description": "Lush avocado orchard with ripe fruits",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "avocado orchard"
+    },
+    {
+      "id": "farmer-portrait-1",
+      "description": "Portrait of an Ethiopian farmer",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "ethiopian farmer"
+    },
+    {
+      "id": "irrigation-system-1",
+      "description": "Modern irrigation system in a vegetable farm",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "farm irrigation"
+    },
+    {
+      "id": "sesame-field-1",
+      "description": "A vast field of sesame plants ready for harvest.",
+      "imageUrl": "https://picsum.photos/seed/107/600/400",
+      "imageHint": "sesame field"
+    },
+    {
+      "id": "map-placeholder-1",
+      "description": "A placeholder map showing a pin in a rural area of Ethiopia.",
+      "imageUrl": "https://picsum.photos/seed/108/800/400",
+      "imageHint": "ethiopia map"
+    },
+    {
+      "id": "wheat-field-2",
+      "description": "Another view of a golden wheat field.",
+      "imageUrl": "https://picsum.photos/seed/109/600/400",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "wheat-field-3",
+      "description": "Close up of wheat stalks.",
+      "imageUrl": "https://picsum.photos/seed/110/600/400",
+      "imageHint": "wheat grain"
+    },
+    {
+      "id": "sesame-field-2",
+      "description": "Sesame plants in bloom.",
+      "imageUrl": "https://picsum.photos/seed/111/600/400",
+      "imageHint": "sesame flower"
+    },
+    {
+      "id": "sesame-field-3",
+      "description": "Harvesting sesame seeds.",
+      "imageUrl": "https://picsum.photos/seed/112/600/400",
+      "imageHint": "sesame harvest"
+    },
+    {
+      "id": "avocado-orchard-2",
+      "description": "Avocado trees with sunlight filtering through leaves.",
+      "imageUrl": "https://picsum.photos/seed/113/600/400",
+      "imageHint": "avocado tree"
+    },
+    {
+      "id": "avocado-orchard-3",
+      "description": "A hand holding a freshly picked avocado.",
+      "imageUrl": "https://picsum.photos/seed/114/600/400",
+      "imageHint": "holding avocado"
+    }
+  ]
 }
