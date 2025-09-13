@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, useTransition } from "react";
-import { useFormState } from "react-dom";
+import { useState, useTransition, useActionState } from "react";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -23,6 +22,8 @@ type Step = "amount" | "payment" | "confirmation";
 
 const initialState = {
   message: "",
+  error: undefined,
+  investmentId: undefined,
 };
 
 export default function InvestModal({ project }: { project: Project }) {
@@ -32,7 +33,7 @@ export default function InvestModal({ project }: { project: Project }) {
   const [investmentId, setInvestmentId] = useState<string | undefined>();
   const [finalInvestment, setFinalInvestment] = useState<Investment | undefined>();
 
-  const [formState, formAction] = useFormState(initiateInvestment, initialState);
+  const [formState, formAction] = useActionState(initiateInvestment, initialState);
   const [isPending, startTransition] = useTransition();
   const { toast } = useToast();
 
@@ -90,7 +91,7 @@ export default function InvestModal({ project }: { project: Project }) {
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">
         {step === "amount" && (
-          <form action={handleAmountSubmit}>
+          <form action={formAction}>
             <DialogHeader>
               <DialogTitle className="font-headline text-2xl">Invest in {project.title}</DialogTitle>
               <DialogDescription>
