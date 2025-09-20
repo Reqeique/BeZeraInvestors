@@ -53,6 +53,7 @@ export default async function ProjectDetailPage({ params }: { params: { id: stri
                       className="object-cover"
                       data-ai-hint={mediaItem.hint}
                       sizes="100vw"
+                      priority={index === 0}
                     />
                   </div>
                 </CarouselItem>
